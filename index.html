@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Undangan Pernikahan — Nadia &amp; Raka</title>
+  <title>The Intimate Wedding of Iin &amp; Ibnu</title>
 
-  <!-- Google Fonts: Tipografi Romantis & Elegan -->
+  <!-- Google Fonts: Romantic & Elegant Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -15,7 +15,7 @@
 
   <style>
     /* =====================================================
-       VARIABEL WARNA & TIPOGRAFI (PALET SAGE & KREM)
+       COLOR PALETTE & TYPOGRAPHY (SAGE & CREAM)
     ===================================================== */
     :root {
       --bg-cream: #FAF7F2;
@@ -43,7 +43,7 @@
       --radius-pill: 999px;
     }
 
-    /* Reset & Dasar */
+    /* Reset & Base */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -78,7 +78,7 @@
       font-family: inherit;
     }
 
-    /* Tekstur halus kertas botani */
+    /* Subtle botanical paper texture */
     body::before {
       content: "";
       position: fixed;
@@ -92,7 +92,7 @@
       background-position: 0 0, 14px 14px;
     }
 
-    /* Kontainer Utama */
+    /* Main Container */
     .invitation-wrapper {
       position: relative;
       z-index: 2;
@@ -105,7 +105,7 @@
     }
 
     /* =====================================================
-       ANIMASI DAUN / KELOPAK MELAYANG
+       FLOATING LEAVES ANIMATION
     ===================================================== */
     #petals-container {
       position: fixed;
@@ -141,7 +141,7 @@
     }
 
     /* =====================================================
-       ORNAMEN SVG SUDUT & PEMISAH
+       BOTANICAL SVG ORNAMENTS & DIVIDERS
     ===================================================== */
     .ornament-corner {
       position: absolute;
@@ -192,7 +192,7 @@
     }
 
     /* =====================================================
-       HALAMAN COVER (OVERLAY PEMBUKA)
+       OPENING COVER OVERLAY
     ===================================================== */
     .cover-screen {
       position: fixed;
@@ -289,7 +289,7 @@
       word-break: break-word;
     }
 
-    /* Tombol Umum */
+    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -346,7 +346,7 @@
     }
 
     /* =====================================================
-       SECTION UMUM & ANIMASI SCROLL REVEAL
+       SECTIONS & SCROLL REVEAL
     ===================================================== */
     section {
       position: relative;
@@ -531,7 +531,7 @@
     }
 
     /* =====================================================
-       QUOTE / AYAT
+       QUOTE / VERSE
     ===================================================== */
     .quote-card {
       max-width: 440px;
@@ -560,7 +560,7 @@
     }
 
     /* =====================================================
-       PROFIL MEMPELAI
+       COUPLE PROFILES
     ===================================================== */
     .couple-container {
       display: flex;
@@ -665,7 +665,7 @@
     }
 
     /* =====================================================
-       KISAH CINTA (TIMELINE)
+       OUR STORY (TIMELINE)
     ===================================================== */
     .timeline {
       position: relative;
@@ -733,7 +733,7 @@
     }
 
     /* =====================================================
-       DETAIL ACARA
+       EVENT DETAILS
     ===================================================== */
     .events-grid {
       display: grid;
@@ -821,7 +821,7 @@
     }
 
     /* =====================================================
-       GALERI FOTO
+       GALLERY
     ===================================================== */
     .gallery-grid {
       display: grid;
@@ -954,7 +954,7 @@
     }
 
     /* =====================================================
-       AMPLOP DIGITAL (WEDDING GIFT)
+       WEDDING GIFT
     ===================================================== */
     .gift-grid {
       display: grid;
@@ -1010,7 +1010,7 @@
     }
 
     /* =====================================================
-       RSVP & BUKU TAMU
+       RSVP & WISHES
     ===================================================== */
     .rsvp-card {
       max-width: 430px;
@@ -1174,7 +1174,7 @@
     }
 
     /* =====================================================
-       PEMUTAR MUSIK LOKAL MENGAMBANG (FLOATING PLAYER)
+       FLOATING LOCAL MUSIC PLAYER
     ===================================================== */
     .music-widget {
       position: fixed;
@@ -1229,7 +1229,7 @@
     .music-info {
       text-align: left;
       line-height: 1.25;
-      max-width: 132px;
+      max-width: 155px;
     }
 
     .music-title {
@@ -1244,10 +1244,13 @@
     .music-status {
       font-size: 0.64rem;
       color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     /* =====================================================
-       TOAST NOTIFIKASI
+       TOAST NOTIFICATION
     ===================================================== */
     .toast {
       position: fixed;
@@ -1273,7 +1276,7 @@
       transform: translate(-50%, 0);
     }
 
-    /* Responsif */
+    /* Responsive */
     @media (max-width: 420px) {
       section {
         padding: 52px 18px;
@@ -1299,12 +1302,10 @@
 <body class="locked">
 
   <!-- ===================================================
-       SIMBOL ORNAMEN DAUN SVG (REUSABLE)
-       Dipanggil ulang lewat <use href="#..."> agar rapi
+       REUSABLE BOTANICAL SVG SYMBOLS
   ==================================================== -->
   <svg style="display:none" aria-hidden="true">
     <defs>
-      <!-- Ranting Daun Eucalyptus / Zaitun untuk Sudut -->
       <g id="leaf-branch">
         <path d="M8,165 C22,125 48,78 96,38 C118,20 138,10 156,5" fill="none" stroke="#6B8068" stroke-width="1.8" stroke-linecap="round"/>
         <path d="M22,130 C4,122 0,104 12,92 C25,99 29,116 22,130 Z" fill="#A8B9A4" fill-opacity="0.72" stroke="#5E735B" stroke-width="1"/>
@@ -1314,14 +1315,12 @@
         <path d="M79,53 C68,36 74,18 90,15 C96,30 92,45 79,53 Z" fill="#6B8068" fill-opacity="0.58" stroke="#4D604A" stroke-width="1"/>
         <path d="M108,33 C124,42 140,34 142,20 C126,16 113,22 108,33 Z" fill="#B69A6B" fill-opacity="0.45" stroke="#8C744E" stroke-width="0.9"/>
         <path d="M126,17 C124,6 132,1 142,2 C142,11 135,17 126,17 Z" fill="#89A085" fill-opacity="0.75" stroke="#5E735B" stroke-width="0.9"/>
-        <!-- Aksen kuntum kecil -->
         <circle cx="52" cy="118" r="3" fill="#B69A6B" fill-opacity="0.75"/>
         <circle cx="58" cy="110" r="2.2" fill="#D9C8A9"/>
         <circle cx="101" cy="68" r="2.6" fill="#B69A6B" fill-opacity="0.7"/>
         <circle cx="132" cy="36" r="2.4" fill="#D9C8A9"/>
       </g>
 
-      <!-- Pemisah Ranting Daun Simetris -->
       <g id="leaf-divider">
         <path d="M8,16 C38,16 62,15 84,15" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
         <path d="M192,16 C162,16 138,15 116,15" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
@@ -1331,64 +1330,60 @@
         <circle cx="100" cy="15" r="2.2" fill="#FAF7F2"/>
       </g>
 
-      <!-- Kelopak Daun Kecil untuk Partikel Melayang -->
       <g id="mini-leaf">
         <path d="M12,2 C5,4 2,11 4,20 C13,20 20,14 21,6 C18,3 15,2 12,2 Z" fill="currentColor"/>
       </g>
     </defs>
   </svg>
 
-  <!-- Kontainer Partikel Daun Melayang -->
+  <!-- Floating Leaves Container -->
   <div id="petals-container" aria-hidden="true"></div>
 
   <!-- ===================================================
-       ELEMEN AUDIO MP3 LOKAL
-       GANTI: Simpan file lagu kamu bernama "musik.mp3"
-       di folder yang sama dengan index.html ini
+       LOCAL MP3 AUDIO
+       Place your MP3 file named "aamiin-paling-serius.mp3"
+       in the same folder as this index.html file
   ==================================================== -->
   <audio id="bg-music" preload="auto" loop>
-    <source src="musik.mp3" type="audio/mpeg" />
+    <source src="aamiin-paling-serius.mp3" type="audio/mpeg" />
   </audio>
 
   <!-- ===================================================
-       HALAMAN PEMBUKA (COVER UNDANGAN)
+       OPENING COVER
   ==================================================== -->
-  <div class="cover-screen" id="cover-screen" role="dialog" aria-label="Pembuka Undangan">
+  <div class="cover-screen" id="cover-screen" role="dialog" aria-label="Wedding Invitation Cover">
     <div class="cover-card">
       <svg class="ornament-corner ornament-tl" viewBox="0 0 165 170"><use href="#leaf-branch"/></svg>
       <svg class="ornament-corner ornament-br" viewBox="0 0 165 170"><use href="#leaf-branch"/></svg>
 
-      <p class="cover-label">The Wedding Of</p>
+      <p class="cover-label">The Intimate Wedding Of</p>
 
-      <!-- Ornamen daun mini atas -->
       <div class="botanical-divider" style="margin: 0 auto 10px;">
         <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
       </div>
 
-      <!-- GANTI: Nama panggilan mempelai -->
-      <h1 class="cover-couple">Nadia &amp; Raka</h1>
+      <h1 class="cover-couple">Iin &amp; Ibnu</h1>
 
-      <!-- GANTI: Tanggal pernikahan -->
+      <!-- EDIT: Your wedding date -->
       <p class="cover-date">20 . 06 . 2027</p>
 
       <div class="guest-box">
-        <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
-        <div class="guest-name" id="guest-name">Tamu Undangan</div>
+        <p>Dear Beloved Guest,</p>
+        <div class="guest-name" id="guest-name">Honored Guest</div>
       </div>
 
       <button type="button" class="btn btn-primary" id="open-btn">
-        <!-- Ikon amplop -->
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <rect x="2" y="4" width="20" height="16" rx="2"/>
           <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
         </svg>
-        Buka Undangan
+        Open Invitation
       </button>
     </div>
   </div>
 
   <!-- ===================================================
-       KONTEN UTAMA UNDANGAN
+       MAIN INVITATION CONTENT
   ==================================================== -->
   <main class="invitation-wrapper">
 
@@ -1398,47 +1393,46 @@
       <svg class="ornament-corner ornament-tr" viewBox="0 0 165 170"><use href="#leaf-branch"/></svg>
 
       <div class="hero-arch reveal">
-        <div class="hero-monogram">N &amp; R</div>
-        <p class="eyebrow">Walimatul Ursy</p>
+        <div class="hero-monogram">I &amp; I</div>
+        <p class="eyebrow">Intimate Celebration</p>
 
-        <!-- GANTI: Nama mempelai -->
         <h2 class="hero-names">
-          Nadia
+          Iin
           <span>&amp;</span>
-          Raka
+          Ibnu
         </h2>
 
         <div class="botanical-divider" style="margin: 14px auto;">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
 
-        <!-- GANTI: Tanggal dan lokasi singkat -->
-        <p class="hero-date">Minggu, 20 Juni 2027</p>
-        <p class="hero-venue-short">Taman Botani Serang, Banten</p>
+        <!-- EDIT: Date & short venue -->
+        <p class="hero-date">Sunday, June 20, 2027</p>
+        <p class="hero-venue-short">Botanical Garden Pavilion, Serang, Banten</p>
       </div>
 
-      <!-- Hitung Mundur -->
+      <!-- Countdown -->
       <div class="countdown-grid reveal" id="countdown">
         <div class="countdown-item">
           <div class="countdown-num" id="cd-days">00</div>
-          <div class="countdown-label">Hari</div>
+          <div class="countdown-label">Days</div>
         </div>
         <div class="countdown-item">
           <div class="countdown-num" id="cd-hours">00</div>
-          <div class="countdown-label">Jam</div>
+          <div class="countdown-label">Hours</div>
         </div>
         <div class="countdown-item">
           <div class="countdown-num" id="cd-minutes">00</div>
-          <div class="countdown-label">Menit</div>
+          <div class="countdown-label">Minutes</div>
         </div>
         <div class="countdown-item">
           <div class="countdown-num" id="cd-seconds">00</div>
-          <div class="countdown-label">Detik</div>
+          <div class="countdown-label">Seconds</div>
         </div>
       </div>
     </section>
 
-    <!-- 2. QUOTE / DOA -->
+    <!-- 2. QUOTE / VERSE -->
     <section class="section-dark-sage">
       <div class="quote-card reveal">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#D9C8A9" stroke-width="1.4" style="margin-bottom:10px;">
@@ -1446,129 +1440,132 @@
           <path d="M12 14v-4m0 0-2-2m2 2 2-2"/>
         </svg>
         <p class="quote-text">
-          “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
+          “And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.”
         </p>
         <p class="quote-source">QS. Ar-Rum : 21</p>
       </div>
     </section>
 
-    <!-- 3. PROFIL MEMPELAI -->
-    <section id="mempelai">
+    <!-- 3. BRIDE & GROOM -->
+    <section id="couple">
       <svg class="ornament-corner ornament-bl" viewBox="0 0 165 170" style="opacity:0.45;"><use href="#leaf-branch"/></svg>
 
       <div class="reveal">
-        <p class="eyebrow">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
-        <h2 class="section-title">Mempelai</h2>
+        <p class="eyebrow">With Grateful Hearts</p>
+        <h2 class="section-title">The Couple</h2>
         <div class="botanical-divider">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
         <p class="section-subtitle">
-          Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami:
+          Together with our families, we joyfully invite you to join us in celebrating our intimate wedding union:
         </p>
       </div>
 
       <div class="couple-container">
-        <!-- Mempelai Wanita -->
+        <!-- Bride -->
         <article class="person-card reveal">
           <div class="portrait-arch">
-            <!-- GANTI: Hapus div .portrait-placeholder dan aktifkan tag img di bawah -->
-            <!-- <img src="foto-wanita.jpg" alt="Foto Mempelai Wanita" /> -->
+            <!-- EDIT: Remove .portrait-placeholder and uncomment img tag below -->
+            <!-- <img src="bride.jpg" alt="Iin Yuningsih" /> -->
             <div class="portrait-placeholder">
               <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
                 <path d="M12 22c-3-4-6-7-6-11a6 6 0 1 1 12 0c0 4-3 7-6 11z"/>
                 <circle cx="12" cy="10" r="2.2"/>
               </svg>
-              <span>Nadia</span>
+              <span>Iin</span>
             </div>
           </div>
-          <!-- GANTI: Data Mempelai Wanita -->
-          <h3 class="person-name">Nadia</h3>
-          <p class="person-fullname">Nadia Rahmawati, S.Psi.</p>
+          <h3 class="person-name">Iin</h3>
+          <p class="person-fullname">Iin Yuningsih</p>
+          <!-- EDIT: Parents' names -->
           <p class="person-parents">
-            Putri pertama dari Bapak Hendra Wijaya<br />
-            &amp; Ibu Siti Aminah
+            Daughter of Mr. Father's Name<br />
+            &amp; Mrs. Mother's Name
           </p>
           <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="person-ig">
-            @nadiarahmawati
+            @iinyuningsih
           </a>
         </article>
 
         <div class="ampersand-badge reveal">&amp;</div>
 
-        <!-- Mempelai Pria -->
+        <!-- Groom -->
         <article class="person-card reveal">
           <div class="portrait-arch">
-            <!-- GANTI: Hapus div .portrait-placeholder dan aktifkan tag img di bawah -->
-            <!-- <img src="foto-pria.jpg" alt="Foto Mempelai Pria" /> -->
+            <!-- EDIT: Remove .portrait-placeholder and uncomment img tag below -->
+            <!-- <img src="groom.jpg" alt="Ibnurus Abdul Azis" /> -->
             <div class="portrait-placeholder">
               <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
                 <path d="M12 22c-3-4-6-7-6-11a6 6 0 1 1 12 0c0 4-3 7-6 11z"/>
                 <path d="M9.5 10.5 12 8l2.5 2.5"/>
               </svg>
-              <span>Raka</span>
+              <span>Ibnu</span>
             </div>
           </div>
-          <!-- GANTI: Data Mempelai Pria -->
-          <h3 class="person-name">Raka</h3>
-          <p class="person-fullname">Raka Pratama, S.Kom.</p>
+          <h3 class="person-name">Ibnu</h3>
+          <p class="person-fullname">Ibnurus Abdul Azis</p>
+          <!-- EDIT: Parents' names -->
           <p class="person-parents">
-            Putra kedua dari Bapak Bambang Suryanto<br />
-            &amp; Ibu Ratna Dewi
+            Son of Mr. Father's Name<br />
+            &amp; Mrs. Mother's Name
           </p>
           <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="person-ig">
-            @rakapratama
+            @ibnurusabdulazis
           </a>
         </article>
       </div>
     </section>
 
-    <!-- 4. KISAH CINTA -->
-    <section class="section-ivory" id="kisah">
+    <!-- 4. OUR STORY -->
+    <section class="section-ivory" id="story">
       <div class="reveal">
         <p class="eyebrow">Our Journey</p>
-        <h2 class="section-title">Kisah Cinta</h2>
+        <h2 class="section-title">Love Story</h2>
         <div class="botanical-divider">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
       </div>
 
-      <!-- GANTI: Cerita singkat pasangan -->
+      <!-- EDIT: Couple's story -->
       <div class="timeline">
         <div class="timeline-item reveal">
           <span class="timeline-dot"></span>
-          <span class="timeline-year">2023</span>
-          <h3 class="timeline-title">Pertemuan Pertama</h3>
-          <p>Berawal dari obrolan sederhana di sebuah kegiatan komunitas, benih pertemanan perlahan tumbuh menjadi rasa nyaman dan saling memahami.</p>
+          <span class="timeline-year">First Chapter</span>
+          <h3 class="timeline-title">Where It Began</h3>
+          <p>What started as a simple conversation slowly blossomed into comfort, laughter, and a quiet understanding that felt like home.</p>
         </div>
         <div class="timeline-item reveal">
           <span class="timeline-dot"></span>
-          <span class="timeline-year">2025</span>
-          <h3 class="timeline-title">Langkah Lebih Serius</h3>
-          <p>Setelah dua tahun berjalan beriringan, kami memutuskan mempertemukan kedua keluarga untuk mempererat silaturahmi dan niat baik.</p>
+          <span class="timeline-year">Growing Together</span>
+          <h3 class="timeline-title">A Shared Promise</h3>
+          <p>Through every season, we learned to support each other’s dreams and chose to walk forward hand in hand with sincere intentions.</p>
         </div>
         <div class="timeline-item reveal">
           <span class="timeline-dot"></span>
           <span class="timeline-year">2027</span>
-          <h3 class="timeline-title">Hari Bahagia</h3>
-          <p>Dengan penuh syukur, kami siap memulai lembaran baru bersama dalam ikatan suci pernikahan yang penuh berkah.</p>
+          <h3 class="timeline-title">Forever Begins</h3>
+          <p>Surrounded by our dearest family and closest friends, we are ready to begin our newest chapter as husband and wife.</p>
         </div>
       </div>
     </section>
 
-    <!-- 5. JADWAL & LOKASI ACARA -->
-    <section class="section-soft" id="acara">
+    <!-- 5. EVENT SCHEDULE -->
+    <section class="section-soft" id="events">
       <svg class="ornament-corner ornament-tr" viewBox="0 0 165 170" style="opacity:0.55;"><use href="#leaf-branch"/></svg>
 
       <div class="reveal">
         <p class="eyebrow">Save The Date</p>
-        <h2 class="section-title">Rangkaian Acara</h2>
+        <h2 class="section-title">The Celebration</h2>
         <div class="botanical-divider">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
+        <p class="section-subtitle">
+          An intimate gathering with the people who mean the most to us.
+        </p>
       </div>
 
       <div class="events-grid">
-        <!-- Akad Nikah -->
+        <!-- Solemnization / Akad Nikah -->
         <article class="event-card reveal">
           <div class="event-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1576,23 +1573,23 @@
               <circle cx="15" cy="12" r="5"/>
             </svg>
           </div>
-          <h3 class="event-title">Akad Nikah</h3>
-          <p class="event-date">Minggu, 20 Juni 2027</p>
-          <span class="event-time">08.30 – 10.00 WIB</span>
-          <p class="event-place">Pendopo Taman Botani</p>
+          <h3 class="event-title">Solemnization</h3>
+          <p class="event-date">Sunday, June 20, 2027</p>
+          <span class="event-time">08:30 AM – 10:00 AM WIB</span>
+          <p class="event-place">Garden Pavilion</p>
           <p class="event-address">Jl. Raya Kebun Hijau No. 18, Serang, Banten</p>
           <div class="event-actions">
-            <!-- GANTI: Link Google Maps -->
+            <!-- EDIT: Google Maps URL -->
             <a href="https://maps.google.com/?q=Serang+Banten" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Buka Google Maps
+              Open Google Maps
             </a>
             <button type="button" class="btn btn-outline" id="add-calendar-btn">
-              Simpan Kalender
+              Save to Calendar
             </button>
           </div>
         </article>
 
-        <!-- Resepsi -->
+        <!-- Intimate Reception -->
         <article class="event-card reveal">
           <div class="event-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1600,190 +1597,189 @@
               <circle cx="12" cy="9" r="2"/>
             </svg>
           </div>
-          <h3 class="event-title">Resepsi</h3>
-          <p class="event-date">Minggu, 20 Juni 2027</p>
-          <span class="event-time">11.00 – 14.00 WIB</span>
+          <h3 class="event-title">Intimate Lunch</h3>
+          <p class="event-date">Sunday, June 20, 2027</p>
+          <span class="event-time">11:00 AM – 02:00 PM WIB</span>
           <p class="event-place">Glasshouse Garden Hall</p>
           <p class="event-address">Jl. Raya Kebun Hijau No. 18, Serang, Banten</p>
           <div class="event-actions">
-            <!-- GANTI: Link Google Maps -->
+            <!-- EDIT: Google Maps URL -->
             <a href="https://maps.google.com/?q=Serang+Banten" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Petunjuk Arah
+              Get Directions
             </a>
           </div>
         </article>
       </div>
     </section>
 
-    <!-- 6. GALERI FOTO -->
-    <section id="galeri">
+    <!-- 6. PHOTO GALLERY -->
+    <section id="gallery">
       <div class="reveal">
         <p class="eyebrow">Sweet Moments</p>
-        <h2 class="section-title">Galeri</h2>
+        <h2 class="section-title">Our Gallery</h2>
         <div class="botanical-divider">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
-        <p class="section-subtitle">Ketuk gambar untuk memperbesar momen bahagia kami.</p>
+        <p class="section-subtitle">Tap any frame to view our cherished moments up close.</p>
       </div>
 
-      <!-- GANTI: Ganti div .gallery-art dengan <img src="galeri-1.jpg" alt="..." /> -->
+      <!-- EDIT: Replace .gallery-art divs with <img src="gallery-1.jpg" alt="..." /> -->
       <div class="gallery-grid reveal">
-        <div class="gallery-item wide" data-caption="Berjalan bersama di bawah rindangnya alam — Foto 1">
+        <div class="gallery-item wide" data-caption="Walking together under the quiet shade of nature">
           <div class="gallery-art" style="background: linear-gradient(135deg, #DCE6DA 0%, #EFE9DC 100%);">
             <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
               <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
               <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
             </svg>
-            <span>Prewedding Garden</span>
-            <small>Ganti dengan galeri-1.jpg</small>
+            <span>Garden Prewedding</span>
+            <small>Replace with gallery-1.jpg</small>
           </div>
         </div>
 
-        <div class="gallery-item" data-caption="Tawa kecil di pagi yang tenang — Foto 2">
+        <div class="gallery-item" data-caption="Quiet laughter on a peaceful morning">
           <div class="gallery-art" style="background: linear-gradient(160deg, #E8EFE6 0%, #D4DFD1 100%);">
             <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
               <circle cx="12" cy="12" r="9"/>
               <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
             </svg>
-            <span>Momen Canda</span>
-            <small>galeri-2.jpg</small>
+            <span>Warm Laughter</span>
+            <small>gallery-2.jpg</small>
           </div>
         </div>
 
-        <div class="gallery-item" data-caption="Janji yang terikat lembut — Foto 3">
+        <div class="gallery-item" data-caption="A gentle promise kept forever">
           <div class="gallery-art" style="background: linear-gradient(160deg, #F0EADF 0%, #E3DAC8 100%);">
             <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
               <circle cx="9.5" cy="12" r="4.5"/>
               <circle cx="14.5" cy="12" r="4.5"/>
             </svg>
-            <span>Cincin &amp; Janji</span>
-            <small>galeri-3.jpg</small>
+            <span>Our Promise</span>
+            <small>gallery-3.jpg</small>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. AMPLOP DIGITAL -->
-    <section class="section-ivory" id="hadiah">
+    <!-- 7. WEDDING GIFT -->
+    <section class="section-ivory" id="gift">
       <div class="reveal">
-        <p class="eyebrow">Wedding Gift</p>
-        <h2 class="section-title">Amplop Digital</h2>
+        <p class="eyebrow">With Appreciation</p>
+        <h2 class="section-title">Wedding Gift</h2>
         <div class="botanical-divider">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
         <p class="section-subtitle">
-          Doa restu Anda merupakan karunia terindah bagi kami. Namun jika Bapak/Ibu/Saudara/i berkenan memberikan tanda kasih, dapat disalurkan melalui:
+          Your presence and warm prayers are the greatest gifts we could ask for. However, if you wish to share a token of love, you may do so below:
         </p>
       </div>
 
       <div class="gift-grid reveal">
-        <!-- GANTI: Rekening 1 -->
+        <!-- EDIT: Bank Account 1 -->
         <div class="bank-card">
           <p class="bank-name">Bank BCA</p>
           <p class="bank-number">1234 5678 9012</p>
-          <p class="bank-holder">a.n. Nadia Rahmawati</p>
-          <button type="button" class="btn btn-soft copy-btn" data-copy="123456789012" data-label="Nomor rekening BCA">
-            Salin Nomor Rekening
+          <p class="bank-holder">Account Name: Iin Yuningsih</p>
+          <button type="button" class="btn btn-soft copy-btn" data-copy="123456789012" data-label="BCA account number">
+            Copy Account Number
           </button>
         </div>
 
-        <!-- GANTI: Rekening 2 -->
+        <!-- EDIT: Bank Account 2 -->
         <div class="bank-card">
           <p class="bank-name">Bank Mandiri</p>
           <p class="bank-number">9876 5432 1098</p>
-          <p class="bank-holder">a.n. Raka Pratama</p>
-          <button type="button" class="btn btn-soft copy-btn" data-copy="987654321098" data-label="Nomor rekening Mandiri">
-            Salin Nomor Rekening
+          <p class="bank-holder">Account Name: Ibnurus Abdul Azis</p>
+          <button type="button" class="btn btn-soft copy-btn" data-copy="987654321098" data-label="Mandiri account number">
+            Copy Account Number
           </button>
         </div>
 
-        <!-- GANTI: Alamat kirim kado -->
+        <!-- EDIT: Gift Delivery Address -->
         <div class="bank-card">
-          <p class="bank-name">Kirim Kado</p>
+          <p class="bank-name">Send a Gift</p>
           <p class="bank-holder" style="margin: 8px 0 14px; color: var(--text-main);">
-            Jl. Melati No. 12, Perumahan Hijau Asri, Serang, Banten 42111
+            Jl. Melati No. 12, Serang, Banten 42111
           </p>
-          <button type="button" class="btn btn-soft copy-btn" data-copy="Jl. Melati No. 12, Perumahan Hijau Asri, Serang, Banten 42111" data-label="Alamat kirim kado">
-            Salin Alamat
+          <button type="button" class="btn btn-soft copy-btn" data-copy="Jl. Melati No. 12, Serang, Banten 42111" data-label="Gift address">
+            Copy Address
           </button>
         </div>
       </div>
     </section>
 
-    <!-- 8. RSVP & BUKU TAMU -->
+    <!-- 8. RSVP & WISHES -->
     <section class="section-soft" id="rsvp">
       <svg class="ornament-corner ornament-bl" viewBox="0 0 165 170" style="opacity:0.45;"><use href="#leaf-branch"/></svg>
 
       <div class="reveal">
-        <p class="eyebrow">RSVP &amp; Ucapan</p>
-        <h2 class="section-title">Doa &amp; Konfirmasi</h2>
+        <p class="eyebrow">RSVP &amp; Wishes</p>
+        <h2 class="section-title">Kind Wishes</h2>
         <div class="botanical-divider">
           <svg viewBox="0 0 200 30"><use href="#leaf-divider"/></svg>
         </div>
         <p class="section-subtitle">
-          Mohon konfirmasi kehadiran dan tuliskan doa terbaik untuk kedua mempelai.
+          As this is an intimate celebration, kindly confirm your attendance and leave your warmest wishes for us.
         </p>
       </div>
 
       <form class="rsvp-card reveal" id="rsvp-form">
         <div class="form-group">
-          <label for="sender-name">Nama Anda</label>
-          <input type="text" id="sender-name" class="form-control" placeholder="Masukkan nama lengkap" required />
+          <label for="sender-name">Your Name</label>
+          <input type="text" id="sender-name" class="form-control" placeholder="Enter your full name" required />
         </div>
         <div class="form-group">
-          <label for="attendance">Konfirmasi Kehadiran</label>
+          <label for="attendance">Attendance Confirmation</label>
           <select id="attendance" class="form-control" required>
-            <option value="Hadir">Insya Allah Hadir</option>
-            <option value="Tidak Hadir">Maaf, Tidak Bisa Hadir</option>
-            <option value="Masih Ragu">Masih Ragu</option>
+            <option value="Attending">Joyfully Attending</option>
+            <option value="Unable to Attend">Regretfully Unable to Attend</option>
+            <option value="Maybe">Still Uncertain</option>
           </select>
         </div>
         <div class="form-group" id="guest-count-wrap">
-          <label for="guest-count">Jumlah Tamu</label>
+          <label for="guest-count">Number of Guests</label>
           <select id="guest-count" class="form-control">
-            <option value="1">1 Orang</option>
-            <option value="2" selected>2 Orang</option>
-            <option value="3">3 Orang</option>
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
           </select>
         </div>
         <div class="form-group">
-          <label for="wish-message">Ucapan &amp; Doa</label>
-          <textarea id="wish-message" class="form-control" placeholder="Tuliskan doa dan ucapan hangat untuk mempelai..." required></textarea>
+          <label for="wish-message">Your Wishes &amp; Prayers</label>
+          <textarea id="wish-message" class="form-control" placeholder="Write a warm message for Iin & Ibnu..." required></textarea>
         </div>
         <button type="submit" class="btn btn-primary" style="width:100%;">
-          Kirim Ucapan &amp; Konfirmasi
+          Send RSVP &amp; Wishes
         </button>
       </form>
 
       <div class="rsvp-summary reveal">
-        <span id="wish-count">0 Ucapan</span>
-        <span id="attend-count">0 Konfirmasi Hadir</span>
+        <span id="wish-count">0 Wishes</span>
+        <span id="attend-count">0 Guests Attending</span>
       </div>
 
       <div class="wishes-list reveal" id="wishes-list"></div>
     </section>
 
-    <!-- 9. PENUTUP -->
+    <!-- 9. FOOTER -->
     <footer class="footer">
       <div class="botanical-divider" style="margin-top:0;">
         <svg viewBox="0 0 200 30" style="color:#D9C8A9;"><use href="#leaf-divider"/></svg>
       </div>
       <p>
-        Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.
+        It would be our greatest honor and joy to share this intimate moment with you. Thank you for your love, prayers, and presence.
       </p>
       <p style="font-family:var(--font-serif); font-size:1rem; letter-spacing:0.06em;">
-        Wassalamu’alaikum Warahmatullahi Wabarakatuh
+        With all our love,
       </p>
-      <div class="footer-names">Nadia &amp; Raka</div>
-      <p class="footer-copy">Beserta Keluarga Besar</p>
+      <div class="footer-names">Iin &amp; Ibnu</div>
+      <p class="footer-copy">Together with Our Families</p>
     </footer>
   </main>
 
   <!-- ===================================================
-       TOMBOL MUSIK LOKAL MENGAMBANG
+       FLOATING LOCAL MUSIC PLAYER
   ==================================================== -->
   <div class="music-widget" id="music-widget">
-    <button type="button" class="music-btn" id="music-toggle" aria-label="Putar atau jeda musik latar">
+    <button type="button" class="music-btn" id="music-toggle" aria-label="Play or pause background music">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="music-icon">
         <path d="M9 18V5l12-2v13"/>
         <circle cx="6" cy="18" r="3"/>
@@ -1791,37 +1787,35 @@
       </svg>
     </button>
     <div class="music-info">
-      <!-- GANTI: Judul lagu kamu -->
-      <div class="music-title">Lagu Latar Pernikahan</div>
-      <div class="music-status" id="music-status">Siap diputar</div>
+      <div class="music-title">Amin Paling Serius</div>
+      <div class="music-status" id="music-status">Sal Priadi &amp; Nadin Amizah</div>
     </div>
   </div>
 
-  <!-- Lightbox Galeri -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+  <!-- Gallery Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
     <div class="lightbox-box">
-      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tutup">&times;</button>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
       <div class="lightbox-content" id="lightbox-content"></div>
       <div class="lightbox-caption" id="lightbox-caption"></div>
     </div>
   </div>
 
-  <!-- Toast Notifikasi -->
+  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
     /* =====================================================
-       KONFIGURASI UTAMA (MUDAH DIEDIT)
+       MAIN CONFIGURATION (EASY TO EDIT)
     ===================================================== */
     const CONFIG = {
       weddingDateISO: "2027-06-20T08:30:00+07:00",
-      eventTitle: "Pernikahan Nadia & Raka",
-      eventLocation: "Taman Botani Serang, Jl. Raya Kebun Hijau No. 18, Serang, Banten",
-      eventDetails: "Akad Nikah: 08.30 - 10.00 WIB | Resepsi: 11.00 - 14.00 WIB",
-      storageKey: "undangan_nature_ucapan_v1"
+      eventTitle: "The Intimate Wedding of Iin & Ibnu",
+      eventLocation: "Botanical Garden Pavilion, Jl. Raya Kebun Hijau No. 18, Serang, Banten",
+      eventDetails: "Solemnization: 08:30 AM - 10:00 AM WIB | Intimate Lunch: 11:00 AM - 02:00 PM WIB",
+      storageKey: "iin_ibnu_wedding_wishes_v1"
     };
 
-    /* Helper Keamanan & Toast */
     function escapeHtml(str) {
       return String(str)
         .replace(/&/g, "&amp;")
@@ -1837,11 +1831,11 @@
       el.textContent = message;
       el.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove("show"), 3000);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
     }
 
     /* =====================================================
-       1. NAMA TAMU OTOMATIS DARI URL (?to=Nama+Tamu)
+       1. GUEST NAME FROM URL (?to=Guest+Name)
     ===================================================== */
     const urlParams = new URLSearchParams(window.location.search);
     const rawGuest = urlParams.get("to") || urlParams.get("u");
@@ -1855,22 +1849,20 @@
     }
 
     /* =====================================================
-       2. PEMUTAR MUSIK MP3 LOKAL
+       2. LOCAL MP3 MUSIC PLAYER
     ===================================================== */
     const audio = document.getElementById("bg-music");
     const musicWidget = document.getElementById("music-widget");
     const musicToggle = document.getElementById("music-toggle");
     const musicStatus = document.getElementById("music-status");
-    let isPlaying = false;
     let audioMissing = false;
 
     function updateMusicUI(playing, customStatus) {
-      isPlaying = playing;
       musicToggle.classList.toggle("playing", playing);
       if (customStatus) {
         musicStatus.textContent = customStatus;
       } else {
-        musicStatus.textContent = playing ? "Sedang diputar" : "Dijeda";
+        musicStatus.textContent = playing ? "Now playing" : "Paused";
       }
     }
 
@@ -1880,15 +1872,15 @@
         promise
           .then(() => {
             audioMissing = false;
-            updateMusicUI(true);
+            updateMusicUI(true, "Sal Priadi & Nadin Amizah");
           })
           .catch(() => {
             if (audio.error || audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
               audioMissing = true;
-              updateMusicUI(false, "musik.mp3 belum ada");
-              showToast("File musik.mp3 belum ditemukan di folder proyek.");
+              updateMusicUI(false, "MP3 file not found");
+              showToast("Please add aamiin-paling-serius.mp3 in the same folder.");
             } else {
-              updateMusicUI(false, "Ketuk untuk putar");
+              updateMusicUI(false, "Tap to play");
             }
           });
       }
@@ -1896,12 +1888,12 @@
 
     audio.addEventListener("error", () => {
       audioMissing = true;
-      updateMusicUI(false, "musik.mp3 belum ada");
+      updateMusicUI(false, "MP3 file not found");
     });
 
     musicToggle.addEventListener("click", () => {
       if (audioMissing) {
-        showToast("Tambahkan file musik.mp3 satu folder dengan index.html lalu refresh.");
+        showToast("Place aamiin-paling-serius.mp3 next to index.html and refresh.");
         return;
       }
       if (audio.paused) {
@@ -1913,7 +1905,7 @@
     });
 
     /* =====================================================
-       3. TOMBOL BUKA UNDANGAN
+       3. OPEN INVITATION BUTTON
     ===================================================== */
     const coverScreen = document.getElementById("cover-screen");
     const openBtn = document.getElementById("open-btn");
@@ -1927,7 +1919,7 @@
     });
 
     /* =====================================================
-       4. PARTIKEL DAUN MELAYANG HALUS
+       4. FLOATING LEAVES
     ===================================================== */
     function initFloatingLeaves() {
       const container = document.getElementById("petals-container");
@@ -1955,7 +1947,7 @@
     initFloatingLeaves();
 
     /* =====================================================
-       5. HITUNG MUNDUR (COUNTDOWN)
+       5. COUNTDOWN TIMER
     ===================================================== */
     const targetTime = new Date(CONFIG.weddingDateISO).getTime();
 
@@ -1965,7 +1957,7 @@
       const box = document.getElementById("countdown");
 
       if (diff <= 0) {
-        box.innerHTML = `<div class="countdown-done">Alhamdulillah, Hari Bahagia Telah Tiba</div>`;
+        box.innerHTML = `<div class="countdown-done">Today is our happily ever after!</div>`;
         return;
       }
 
@@ -1983,11 +1975,11 @@
     setInterval(updateCountdown, 1000);
 
     /* =====================================================
-       6. SIMPAN KE GOOGLE CALENDAR
+       6. SAVE TO GOOGLE CALENDAR
     ===================================================== */
     document.getElementById("add-calendar-btn").addEventListener("click", () => {
-      const startUTC = "20270620T013000Z"; // 08:30 WIB
-      const endUTC = "20270620T070000Z";   // 14:00 WIB
+      const startUTC = "20270620T013000Z";
+      const endUTC = "20270620T070000Z";
       const url = new URL("https://calendar.google.com/calendar/render");
       url.searchParams.set("action", "TEMPLATE");
       url.searchParams.set("text", CONFIG.eventTitle);
@@ -1998,7 +1990,7 @@
     });
 
     /* =====================================================
-       7. SALIN NOMOR REKENING & ALAMAT
+       7. COPY ACCOUNT NUMBER & ADDRESS
     ===================================================== */
     function fallbackCopy(text) {
       const textarea = document.createElement("textarea");
@@ -2014,24 +2006,24 @@
     document.querySelectorAll(".copy-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const text = btn.dataset.copy || "";
-        const label = btn.dataset.label || "Teks";
+        const label = btn.dataset.label || "Text";
         if (navigator.clipboard && window.isSecureContext) {
           navigator.clipboard
             .writeText(text)
-            .then(() => showToast(`${label} berhasil disalin!`))
+            .then(() => showToast(`${label} copied!`))
             .catch(() => {
               fallbackCopy(text);
-              showToast(`${label} berhasil disalin!`);
+              showToast(`${label} copied!`);
             });
         } else {
           fallbackCopy(text);
-          showToast(`${label} berhasil disalin!`);
+          showToast(`${label} copied!`);
         }
       });
     });
 
     /* =====================================================
-       8. LIGHTBOX GALERI
+       8. GALLERY LIGHTBOX
     ===================================================== */
     const lightbox = document.getElementById("lightbox");
     const lightboxContent = document.getElementById("lightbox-content");
@@ -2070,22 +2062,22 @@
     });
 
     /* =====================================================
-       9. RSVP & BUKU TAMU (LOCALSTORAGE)
+       9. RSVP & WISHES (LOCALSTORAGE)
     ===================================================== */
     const defaultWishes = [
       {
         name: "Aulia & Dimas",
-        status: "Hadir",
+        status: "Attending",
         guests: 2,
-        message: "Barakallahu lakuma wa baraka alaikuma. Semoga menjadi keluarga yang sakinah, mawaddah, warahmah!",
-        time: "Baru saja"
+        message: "Wishing Iin & Ibnu a lifetime of love, warmth, and endless blessings. Can't wait to celebrate with you both!",
+        time: "Just now"
       },
       {
         name: "Budi Santoso",
-        status: "Hadir",
+        status: "Attending",
         guests: 1,
-        message: "Selamat menempuh hidup baru Nadia & Raka. Semoga selalu diberkahi kebahagiaan dan ketenangan.",
-        time: "1 jam lalu"
+        message: "Congratulations on your intimate wedding, Iin & Ibnu! May your home always be filled with peace and joy.",
+        time: "1 hour ago"
       }
     ];
 
@@ -2097,7 +2089,7 @@
           if (Array.isArray(parsed)) return parsed;
         }
       } catch (err) {
-        console.warn("Tidak dapat membaca localStorage:", err);
+        console.warn("Unable to read localStorage:", err);
       }
       return defaultWishes;
     }
@@ -2106,7 +2098,7 @@
       try {
         localStorage.setItem(CONFIG.storageKey, JSON.stringify(list));
       } catch (err) {
-        console.warn("Tidak dapat menyimpan ke localStorage:", err);
+        console.warn("Unable to write localStorage:", err);
       }
     }
 
@@ -2118,26 +2110,26 @@
     const guestCountWrap = document.getElementById("guest-count-wrap");
 
     attendanceSelect.addEventListener("change", () => {
-      guestCountWrap.style.display = attendanceSelect.value === "Tidak Hadir" ? "none" : "block";
+      guestCountWrap.style.display = attendanceSelect.value === "Unable to Attend" ? "none" : "block";
     });
 
     function renderWishes() {
       const totalAttend = wishes
-        .filter((w) => w.status === "Hadir")
+        .filter((w) => w.status === "Attending")
         .reduce((sum, w) => sum + (Number(w.guests) || 1), 0);
 
-      wishCountEl.textContent = `${wishes.length} Ucapan`;
-      attendCountEl.textContent = `${totalAttend} Tamu Hadir`;
+      wishCountEl.textContent = `${wishes.length} Wishes`;
+      attendCountEl.textContent = `${totalAttend} Guests Attending`;
 
       wishesListEl.innerHTML = wishes
         .map((w) => {
           const badgeClass =
-            w.status === "Tidak Hadir"
+            w.status === "Unable to Attend"
               ? "absent"
-              : w.status === "Masih Ragu"
+              : w.status === "Maybe"
               ? "maybe"
               : "";
-          const guestText = w.status === "Hadir" ? ` • ${Number(w.guests) || 1} orang` : "";
+          const guestText = w.status === "Attending" ? ` • ${Number(w.guests) || 1} guest(s)` : "";
           return `
             <article class="wish-item">
               <div class="wish-header">
@@ -2156,18 +2148,18 @@
       e.preventDefault();
       const name = senderNameInput.value.trim();
       const status = attendanceSelect.value;
-      const guests = status === "Tidak Hadir" ? 0 : Number(document.getElementById("guest-count").value);
+      const guests = status === "Unable to Attend" ? 0 : Number(document.getElementById("guest-count").value);
       const message = document.getElementById("wish-message").value.trim();
 
       if (!name || !message) {
-        showToast("Nama dan ucapan wajib diisi.");
+        showToast("Please enter your name and wishes.");
         return;
       }
 
       const now = new Date();
-      const formattedTime = now.toLocaleString("id-ID", {
-        day: "numeric",
+      const formattedTime = now.toLocaleString("en-US", {
         month: "short",
+        day: "numeric",
         hour: "2-digit",
         minute: "2-digit"
       });
@@ -2177,13 +2169,13 @@
       renderWishes();
 
       document.getElementById("wish-message").value = "";
-      showToast("Terima kasih! Konfirmasi & ucapanmu sudah tersimpan.");
+      showToast("Thank you! Your RSVP and wishes have been saved.");
     });
 
     renderWishes();
 
     /* =====================================================
-       10. ANIMASI SCROLL REVEAL
+       10. SCROLL REVEAL
     ===================================================== */
     const revealEls = document.querySelectorAll(".reveal");
     const observer = new IntersectionObserver(
