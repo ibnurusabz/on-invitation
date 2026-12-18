@@ -1262,9 +1262,9 @@
 
   <div id="petals-container" aria-hidden="true"></div>
 
-  <!-- LOCAL M4A AUDIO -->
+  <!-- LOCAL M4A AUDIO (MATCHING YOUR GITHUB FILENAME) -->
   <audio id="bg-music" preload="auto" loop>
-    <source src="aamiin-paling-serius.m4a" type="audio/mp4" />
+    <source src="aamiin-paling-serius.mp3.m4a" type="audio/mp4" />
   </audio>
 
   <!-- OPENING COVER -->
@@ -1778,7 +1778,7 @@
             if (audio.error || audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
               audioMissing = true;
               updateMusicUI(false, "Audio file not found");
-              showToast("Please add aamiin-paling-serius.m4a in the same folder.");
+              showToast("Please add aamiin-paling-serius.mp3.m4a in the same folder.");
             } else {
               updateMusicUI(false, "Tap to play");
             }
@@ -1793,7 +1793,7 @@
 
     musicToggle.addEventListener("click", () => {
       if (audioMissing) {
-        showToast("Place aamiin-paling-serius.m4a next to index.html and refresh.");
+        showToast("Place aamiin-paling-serius.mp3.m4a next to index.html and refresh.");
         return;
       }
       if (audio.paused) {
