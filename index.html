@@ -43,7 +43,6 @@
       --radius-pill: 999px;
     }
 
-    /* Reset & Base */
     *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
@@ -78,7 +77,6 @@
       font-family: inherit;
     }
 
-    /* Subtle botanical paper texture */
     body::before {
       content: "";
       position: fixed;
@@ -92,7 +90,6 @@
       background-position: 0 0, 14px 14px;
     }
 
-    /* Main Container */
     .invitation-wrapper {
       position: relative;
       z-index: 2;
@@ -152,28 +149,10 @@
       opacity: 0.85;
     }
 
-    .ornament-tl {
-      top: -12px;
-      left: -14px;
-    }
-
-    .ornament-tr {
-      top: -12px;
-      right: -14px;
-      transform: scaleX(-1);
-    }
-
-    .ornament-bl {
-      bottom: -12px;
-      left: -14px;
-      transform: scaleY(-1);
-    }
-
-    .ornament-br {
-      bottom: -12px;
-      right: -14px;
-      transform: scale(-1, -1);
-    }
+    .ornament-tl { top: -12px; left: -14px; }
+    .ornament-tr { top: -12px; right: -14px; transform: scaleX(-1); }
+    .ornament-bl { bottom: -12px; left: -14px; transform: scaleY(-1); }
+    .ornament-br { bottom: -12px; right: -14px; transform: scale(-1, -1); }
 
     .botanical-divider {
       display: flex;
@@ -306,9 +285,7 @@
       transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
     }
 
-    .btn:active {
-      transform: scale(0.97);
-    }
+    .btn:active { transform: scale(0.97); }
 
     .btn-primary {
       background: linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
@@ -359,9 +336,7 @@
       background: linear-gradient(180deg, var(--bg-sage-soft) 0%, #E7EEE5 100%);
     }
 
-    .section-ivory {
-      background: var(--bg-ivory);
-    }
+    .section-ivory { background: var(--bg-ivory); }
 
     .section-dark-sage {
       background: linear-gradient(160deg, var(--sage-dark) 0%, #344332 100%);
@@ -385,9 +360,7 @@
       line-height: 1.2;
     }
 
-    .section-dark-sage .section-title {
-      color: var(--bg-cream);
-    }
+    .section-dark-sage .section-title { color: var(--bg-cream); }
 
     .section-subtitle {
       font-size: 0.9rem;
@@ -396,9 +369,7 @@
       margin: 8px auto 0;
     }
 
-    .section-dark-sage .section-subtitle {
-      color: rgba(250, 247, 242, 0.82);
-    }
+    .section-dark-sage .section-subtitle { color: rgba(250, 247, 242, 0.82); }
 
     .reveal {
       opacity: 0;
@@ -487,7 +458,6 @@
       margin-top: 4px;
     }
 
-    /* Countdown */
     .countdown-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -600,6 +570,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: 50% 20%;
     }
 
     .portrait-placeholder {
@@ -653,9 +624,7 @@
       transition: background 0.2s ease;
     }
 
-    .person-ig:hover {
-      background: var(--sage-light);
-    }
+    .person-ig:hover { background: var(--sage-light); }
 
     .ampersand-badge {
       font-family: var(--font-script);
@@ -695,9 +664,7 @@
       box-shadow: 0 4px 14px rgba(67, 84, 64, 0.05);
     }
 
-    .timeline-item:last-child {
-      margin-bottom: 0;
-    }
+    .timeline-item:last-child { margin-bottom: 0; }
 
     .timeline-dot {
       position: absolute;
@@ -843,9 +810,7 @@
       transition: transform 0.3s ease;
     }
 
-    .gallery-item:hover {
-      transform: translateY(-4px);
-    }
+    .gallery-item:hover { transform: translateY(-4px); }
 
     .gallery-item.wide {
       grid-column: span 2;
@@ -877,10 +842,7 @@
       margin-top: 8px;
     }
 
-    .gallery-art small {
-      font-size: 0.72rem;
-      opacity: 0.75;
-    }
+    .gallery-art small { font-size: 0.72rem; opacity: 0.75; }
 
     /* Lightbox */
     .lightbox {
@@ -898,10 +860,7 @@
       transition: opacity 0.3s ease, visibility 0.3s ease;
     }
 
-    .lightbox.open {
-      opacity: 1;
-      visibility: visible;
-    }
+    .lightbox.open { opacity: 1; visibility: visible; }
 
     .lightbox-box {
       position: relative;
@@ -1023,9 +982,7 @@
       text-align: left;
     }
 
-    .form-group {
-      margin-bottom: 14px;
-    }
+    .form-group { margin-bottom: 14px; }
 
     .form-group label {
       display: block;
@@ -1079,10 +1036,7 @@
       text-align: left;
     }
 
-    .wishes-list::-webkit-scrollbar {
-      width: 5px;
-    }
-
+    .wishes-list::-webkit-scrollbar { width: 5px; }
     .wishes-list::-webkit-scrollbar-thumb {
       background: var(--sage-light);
       border-radius: 10px;
@@ -1122,15 +1076,8 @@
       color: var(--sage-dark);
     }
 
-    .wish-badge.absent {
-      background: #F4EAE6;
-      color: #845448;
-    }
-
-    .wish-badge.maybe {
-      background: #F4EFE1;
-      color: #7D6838;
-    }
+    .wish-badge.absent { background: #F4EAE6; color: #845448; }
+    .wish-badge.maybe { background: #F4EFE1; color: #7D6838; }
 
     .wish-text {
       font-size: 0.85rem;
@@ -1138,10 +1085,7 @@
       margin-bottom: 6px;
     }
 
-    .wish-meta {
-      font-size: 0.7rem;
-      color: var(--text-muted);
-    }
+    .wish-meta { font-size: 0.7rem; color: var(--text-muted); }
 
     /* =====================================================
        FOOTER
@@ -1217,9 +1161,7 @@
       transition: transform 0.2s ease;
     }
 
-    .music-btn.playing svg {
-      animation: spinSlow 6s linear infinite;
-    }
+    .music-btn.playing svg { animation: spinSlow 6s linear infinite; }
 
     @keyframes spinSlow {
       from { transform: rotate(0deg); }
@@ -1271,39 +1213,21 @@
       text-align: center;
     }
 
-    .toast.show {
-      opacity: 1;
-      transform: translate(-50%, 0);
-    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
 
-    /* Responsive */
     @media (max-width: 420px) {
-      section {
-        padding: 52px 18px;
-      }
-      .countdown-grid {
-        gap: 6px;
-      }
-      .countdown-num {
-        font-size: 1.45rem;
-      }
-      .ornament-corner {
-        width: 125px;
-      }
-      .music-info {
-        display: none;
-      }
-      .music-widget {
-        padding: 5px;
-      }
+      section { padding: 52px 18px; }
+      .countdown-grid { gap: 6px; }
+      .countdown-num { font-size: 1.45rem; }
+      .ornament-corner { width: 125px; }
+      .music-info { display: none; }
+      .music-widget { padding: 5px; }
     }
   </style>
 </head>
 <body class="locked">
 
-  <!-- ===================================================
-       REUSABLE BOTANICAL SVG SYMBOLS
-  ==================================================== -->
+  <!-- REUSABLE BOTANICAL SVG SYMBOLS -->
   <svg style="display:none" aria-hidden="true">
     <defs>
       <g id="leaf-branch">
@@ -1336,21 +1260,14 @@
     </defs>
   </svg>
 
-  <!-- Floating Leaves Container -->
   <div id="petals-container" aria-hidden="true"></div>
 
-  <!-- ===================================================
-       LOCAL MP3 AUDIO
-       Place your MP3 file named "aamiin-paling-serius.mp3"
-       in the same folder as this index.html file
-  ==================================================== -->
+  <!-- LOCAL M4A AUDIO -->
   <audio id="bg-music" preload="auto" loop>
-    <source src="aamiin-paling-serius.mp3" type="audio/mpeg" />
+    <source src="aamiin-paling-serius.m4a" type="audio/mp4" />
   </audio>
 
-  <!-- ===================================================
-       OPENING COVER
-  ==================================================== -->
+  <!-- OPENING COVER -->
   <div class="cover-screen" id="cover-screen" role="dialog" aria-label="Wedding Invitation Cover">
     <div class="cover-card">
       <svg class="ornament-corner ornament-tl" viewBox="0 0 165 170"><use href="#leaf-branch"/></svg>
@@ -1382,9 +1299,7 @@
     </div>
   </div>
 
-  <!-- ===================================================
-       MAIN INVITATION CONTENT
-  ==================================================== -->
+  <!-- MAIN INVITATION CONTENT -->
   <main class="invitation-wrapper">
 
     <!-- 1. HERO & COUNTDOWN -->
@@ -1411,7 +1326,6 @@
         <p class="hero-venue-short">Botanical Garden Pavilion, Serang, Banten</p>
       </div>
 
-      <!-- Countdown -->
       <div class="countdown-grid reveal" id="countdown">
         <div class="countdown-item">
           <div class="countdown-num" id="cd-days">00</div>
@@ -1465,8 +1379,7 @@
         <!-- Bride -->
         <article class="person-card reveal">
           <div class="portrait-arch">
-            <!-- EDIT: Remove .portrait-placeholder and uncomment img tag below -->
-            <!-- <img src="bride.jpg" alt="Iin Yuningsih" /> -->
+            <!-- EDIT: Replace .portrait-placeholder with <img src="assets/bride.jpg" alt="Iin Yuningsih" /> -->
             <div class="portrait-placeholder">
               <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
                 <path d="M12 22c-3-4-6-7-6-11a6 6 0 1 1 12 0c0 4-3 7-6 11z"/>
@@ -1492,8 +1405,7 @@
         <!-- Groom -->
         <article class="person-card reveal">
           <div class="portrait-arch">
-            <!-- EDIT: Remove .portrait-placeholder and uncomment img tag below -->
-            <!-- <img src="groom.jpg" alt="Ibnurus Abdul Azis" /> -->
+            <!-- EDIT: Replace .portrait-placeholder with <img src="assets/groom.jpg" alt="Ibnurus Abdul Azis" /> -->
             <div class="portrait-placeholder">
               <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
                 <path d="M12 22c-3-4-6-7-6-11a6 6 0 1 1 12 0c0 4-3 7-6 11z"/>
@@ -1565,7 +1477,6 @@
       </div>
 
       <div class="events-grid">
-        <!-- Solemnization / Akad Nikah -->
         <article class="event-card reveal">
           <div class="event-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1589,7 +1500,6 @@
           </div>
         </article>
 
-        <!-- Intimate Reception -->
         <article class="event-card reveal">
           <div class="event-icon">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1623,7 +1533,7 @@
         <p class="section-subtitle">Tap any frame to view our cherished moments up close.</p>
       </div>
 
-      <!-- EDIT: Replace .gallery-art divs with <img src="gallery-1.jpg" alt="..." /> -->
+      <!-- EDIT: Replace .gallery-art divs with <img src="assets/gallery-1.jpg" alt="..." /> -->
       <div class="gallery-grid reveal">
         <div class="gallery-item wide" data-caption="Walking together under the quiet shade of nature">
           <div class="gallery-art" style="background: linear-gradient(135deg, #DCE6DA 0%, #EFE9DC 100%);">
@@ -1632,7 +1542,7 @@
               <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
             </svg>
             <span>Garden Prewedding</span>
-            <small>Replace with gallery-1.jpg</small>
+            <small>assets/gallery-1.jpg</small>
           </div>
         </div>
 
@@ -1643,7 +1553,7 @@
               <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
             </svg>
             <span>Warm Laughter</span>
-            <small>gallery-2.jpg</small>
+            <small>assets/gallery-2.jpg</small>
           </div>
         </div>
 
@@ -1654,7 +1564,7 @@
               <circle cx="14.5" cy="12" r="4.5"/>
             </svg>
             <span>Our Promise</span>
-            <small>gallery-3.jpg</small>
+            <small>assets/gallery-3.jpg</small>
           </div>
         </div>
       </div>
@@ -1775,9 +1685,7 @@
     </footer>
   </main>
 
-  <!-- ===================================================
-       FLOATING LOCAL MUSIC PLAYER
-  ==================================================== -->
+  <!-- FLOATING LOCAL MUSIC PLAYER -->
   <div class="music-widget" id="music-widget">
     <button type="button" class="music-btn" id="music-toggle" aria-label="Play or pause background music">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="music-icon">
@@ -1834,9 +1742,7 @@
       toastTimer = setTimeout(() => el.classList.remove("show"), 3200);
     }
 
-    /* =====================================================
-       1. GUEST NAME FROM URL (?to=Guest+Name)
-    ===================================================== */
+    /* 1. GUEST NAME FROM URL (?to=Guest+Name) */
     const urlParams = new URLSearchParams(window.location.search);
     const rawGuest = urlParams.get("to") || urlParams.get("u");
     const guestNameEl = document.getElementById("guest-name");
@@ -1848,9 +1754,7 @@
       senderNameInput.value = cleanGuest;
     }
 
-    /* =====================================================
-       2. LOCAL MP3 MUSIC PLAYER
-    ===================================================== */
+    /* 2. LOCAL M4A MUSIC PLAYER */
     const audio = document.getElementById("bg-music");
     const musicWidget = document.getElementById("music-widget");
     const musicToggle = document.getElementById("music-toggle");
@@ -1859,11 +1763,7 @@
 
     function updateMusicUI(playing, customStatus) {
       musicToggle.classList.toggle("playing", playing);
-      if (customStatus) {
-        musicStatus.textContent = customStatus;
-      } else {
-        musicStatus.textContent = playing ? "Now playing" : "Paused";
-      }
+      musicStatus.textContent = customStatus || (playing ? "Now playing" : "Paused");
     }
 
     function playMusic() {
@@ -1877,8 +1777,8 @@
           .catch(() => {
             if (audio.error || audio.networkState === HTMLMediaElement.NETWORK_NO_SOURCE) {
               audioMissing = true;
-              updateMusicUI(false, "MP3 file not found");
-              showToast("Please add aamiin-paling-serius.mp3 in the same folder.");
+              updateMusicUI(false, "Audio file not found");
+              showToast("Please add aamiin-paling-serius.m4a in the same folder.");
             } else {
               updateMusicUI(false, "Tap to play");
             }
@@ -1888,12 +1788,12 @@
 
     audio.addEventListener("error", () => {
       audioMissing = true;
-      updateMusicUI(false, "MP3 file not found");
+      updateMusicUI(false, "Audio file not found");
     });
 
     musicToggle.addEventListener("click", () => {
       if (audioMissing) {
-        showToast("Place aamiin-paling-serius.mp3 next to index.html and refresh.");
+        showToast("Place aamiin-paling-serius.m4a next to index.html and refresh.");
         return;
       }
       if (audio.paused) {
@@ -1904,9 +1804,7 @@
       }
     });
 
-    /* =====================================================
-       3. OPEN INVITATION BUTTON
-    ===================================================== */
+    /* 3. OPEN INVITATION BUTTON */
     const coverScreen = document.getElementById("cover-screen");
     const openBtn = document.getElementById("open-btn");
 
@@ -1918,9 +1816,7 @@
       revealOnScroll();
     });
 
-    /* =====================================================
-       4. FLOATING LEAVES
-    ===================================================== */
+    /* 4. FLOATING LEAVES */
     function initFloatingLeaves() {
       const container = document.getElementById("petals-container");
       const colors = ["#A8B9A4", "#8FA48B", "#D9C8A9", "#C2CEBC"];
@@ -1946,9 +1842,7 @@
     }
     initFloatingLeaves();
 
-    /* =====================================================
-       5. COUNTDOWN TIMER
-    ===================================================== */
+    /* 5. COUNTDOWN TIMER */
     const targetTime = new Date(CONFIG.weddingDateISO).getTime();
 
     function updateCountdown() {
@@ -1974,9 +1868,7 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    /* =====================================================
-       6. SAVE TO GOOGLE CALENDAR
-    ===================================================== */
+    /* 6. SAVE TO GOOGLE CALENDAR */
     document.getElementById("add-calendar-btn").addEventListener("click", () => {
       const startUTC = "20270620T013000Z";
       const endUTC = "20270620T070000Z";
@@ -1989,9 +1881,7 @@
       window.open(url.toString(), "_blank", "noopener,noreferrer");
     });
 
-    /* =====================================================
-       7. COPY ACCOUNT NUMBER & ADDRESS
-    ===================================================== */
+    /* 7. COPY ACCOUNT NUMBER & ADDRESS */
     function fallbackCopy(text) {
       const textarea = document.createElement("textarea");
       textarea.value = text;
@@ -2022,9 +1912,7 @@
       });
     });
 
-    /* =====================================================
-       8. GALLERY LIGHTBOX
-    ===================================================== */
+    /* 8. GALLERY LIGHTBOX */
     const lightbox = document.getElementById("lightbox");
     const lightboxContent = document.getElementById("lightbox-content");
     const lightboxCaption = document.getElementById("lightbox-caption");
@@ -2061,9 +1949,7 @@
       if (e.key === "Escape") closeLightbox();
     });
 
-    /* =====================================================
-       9. RSVP & WISHES (LOCALSTORAGE)
-    ===================================================== */
+    /* 9. RSVP & WISHES (LOCALSTORAGE) */
     const defaultWishes = [
       {
         name: "Aulia & Dimas",
@@ -2174,9 +2060,7 @@
 
     renderWishes();
 
-    /* =====================================================
-       10. SCROLL REVEAL
-    ===================================================== */
+    /* 10. SCROLL REVEAL */
     const revealEls = document.querySelectorAll(".reveal");
     const observer = new IntersectionObserver(
       (entries) => {
