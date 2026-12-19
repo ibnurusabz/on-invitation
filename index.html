@@ -741,16 +741,42 @@
 
     .vine-path {
       fill: none;
-      stroke-width: 2;
+      stroke-width: 2.4;
       stroke-linecap: round;
       stroke-dasharray: 1;
       stroke-dashoffset: 1;
       pathLength: 1;
-      transition: stroke-dashoffset 1.6s var(--ease-silk);
+      transition: stroke-dashoffset 1.8s var(--ease-silk);
     }
     .timeline.lines-visible .vine-path { stroke-dashoffset: 0; }
-    .vine-sage { stroke: var(--sage-light); }
-    .vine-rose { stroke: var(--rose-soft); }
+    .vine-stem { stroke: var(--sage); }
+
+    .vine-leaf {
+      fill: var(--sage-light);
+      fill-opacity: 0.85;
+      stroke: var(--sage);
+      stroke-width: 0.6;
+      opacity: 0;
+      transform: scale(0.4);
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: opacity 0.6s var(--ease-silk), transform 0.6s var(--ease-silk);
+    }
+    .timeline.lines-visible .vine-leaf { opacity: 1; transform: scale(1); }
+    .timeline.lines-visible .vine-leaf:nth-of-type(2) { transition-delay: 0.3s; }
+    .timeline.lines-visible .vine-leaf:nth-of-type(3) { transition-delay: 0.6s; }
+    .timeline.lines-visible .vine-leaf:nth-of-type(4) { transition-delay: 0.9s; }
+    .timeline.lines-visible .vine-leaf:nth-of-type(5) { transition-delay: 1.2s; }
+
+    .vine-bud {
+      fill: var(--rose);
+      opacity: 0;
+      transform: scale(0.3);
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: opacity 0.6s var(--ease-silk) 1.4s, transform 0.6s var(--ease-silk) 1.4s;
+    }
+    .timeline.lines-visible .vine-bud { opacity: 1; transform: scale(1); }
 
     .timeline-item {
       position: relative;
@@ -772,12 +798,12 @@
       width: 15px;
       height: 15px;
       border-radius: 50%;
-      background: var(--sage);
+      background: radial-gradient(circle at 35% 30%, var(--sage-light), var(--sage) 70%);
       border: 3px solid var(--bg-cream);
       box-shadow: 0 0 0 1px var(--sage-light);
     }
     .timeline-item.merge-dot .timeline-dot {
-      background: linear-gradient(135deg, var(--sage), var(--rose));
+      background: radial-gradient(circle at 35% 30%, var(--rose-soft), var(--rose) 75%);
       box-shadow: 0 0 0 1px var(--gold-soft);
     }
 
@@ -1350,10 +1376,15 @@
 
       <div class="timeline reveal" id="story-timeline">
         <div class="timeline-track" aria-hidden="true">
-          <svg viewBox="0 0 20 460" preserveAspectRatio="none">
-            <path class="vine-path vine-sage" d="M7,10 C2,90 12,170 9,230" />
-            <path class="vine-path vine-rose" d="M13,10 C18,90 8,170 9,230" />
-            <path class="vine-path vine-sage" d="M9,230 C7,300 9,380 9,450" stroke-width="2.4" />
+          <svg viewBox="0 0 28 460" preserveAspectRatio="none">
+            <path class="vine-path vine-stem" d="M14,8 C6,70 22,140 12,210 C4,270 22,340 10,400 C6,420 12,440 14,452" />
+            <path class="vine-leaf" d="M14,60 C26,52 33,62 29,74 C18,77 10,70 14,60 Z" />
+            <path class="vine-leaf" d="M18,130 C6,124 -1,134 3,146 C14,149 21,141 18,130 Z" />
+            <path class="vine-leaf" d="M10,230 C22,223 29,233 25,245 C14,248 6,240 10,230 Z" />
+            <path class="vine-leaf" d="M14,320 C2,314 -5,324 -1,336 C10,339 17,331 14,320 Z" />
+            <path class="vine-bud" d="M14,2 C9,4 9,12 14,16 C19,12 19,4 14,2 Z" />
+            <path class="vine-bud" d="M4,14 C7,8 13,8 14,14 C13,20 7,20 4,14 Z" />
+            <path class="vine-bud" d="M24,14 C21,8 15,8 14,14 C15,20 21,20 24,14 Z" />
           </svg>
         </div>
         <div class="timeline-item reveal-stagger" style="--d:0s">
@@ -1728,13 +1759,18 @@
     openBtn.addEventListener("click", () => {
       if (opened) return;
       opened = true;
+      window.scrollTo(0, 0);
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
       coverScreen.classList.add("opening");
       document.body.classList.remove("locked");
+      window.scrollTo(0, 0);
       musicWidget.classList.add("show");
       playMusic();
       revealOnScroll();
       setTimeout(() => {
         coverScreen.classList.add("opened");
+        window.scrollTo(0, 0);
       }, prefersReduced ? 0 : 1150);
     });
 
